@@ -67,9 +67,9 @@
         "chat",
         "C210"
       ],
-      "digitalPoc": "",
-      "skill": "",
-      "comment": "",
+      "digitalPoc": "Matt_Live_Chat_Redesign",
+      "skill": "g2g_NewAutoSummary_Chat",
+      "comment": "Copilot based AutoSummary (New AutoSummary) Legacy Digital Chat Non-Redesigned UI",
       "tenant": "5157",
       "site": "support",
       "siteName": "Support Page",
