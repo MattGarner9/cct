@@ -220,8 +220,8 @@
     {
       "id": "guide-1btn-redesign",
       "title": "1 Button Template – Chat Redesign",
-      "integration": "guide",
-      "category": "Guide templates",
+      "integration": "ai",
+      "category": "Copilot / AI",
       "tags": [
         "1-button",
         "redesign",
